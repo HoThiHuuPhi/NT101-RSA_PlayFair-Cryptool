@@ -1,0 +1,148 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\App_Nhom4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\rsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\rsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|d:\\app_nhom4\\app_nhom4\\rsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\rsa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\playfair.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\playfair.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|D:\\App_Nhom4\\app_nhom4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B439D4C-B3DA-420B-A7EC-FA59C9D02F0E}|App_Nhom4\\App_Nhom4.csproj|solutionrelative:app_nhom4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Playfair.cs",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\Playfair.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\Playfair.cs",
+              "ToolTip": "D:\\App_Nhom4\\App_Nhom4\\Playfair.cs",
+              "RelativeToolTip": "App_Nhom4\\Playfair.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAD4vxwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T13:24:57.006Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RSA.cs [Design]",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\RSA.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\RSA.cs",
+              "ToolTip": "D:\\App_Nhom4\\App_Nhom4\\RSA.cs [Design]",
+              "RelativeToolTip": "App_Nhom4\\RSA.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:08:56.959Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RSA.cs",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\RSA.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\RSA.cs",
+              "ToolTip": "D:\\App_Nhom4\\App_Nhom4\\RSA.cs",
+              "RelativeToolTip": "App_Nhom4\\RSA.cs",
+              "ViewState": "AgIAAG0BAAAAAAAAAAAmwHoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:09:36.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Menu.cs [Design]",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\Menu.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\Menu.cs",
+              "ToolTip": "D:\\HOCTAP\\2024-2025\\HK2\\ATMMT\\DoAn\\App_Nhom4\\App_Nhom4\\Menu.cs [Design]",
+              "RelativeToolTip": "..\\HOCTAP\\2024-2025\\HK2\\ATMMT\\DoAn\\App_Nhom4\\App_Nhom4\\Menu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:04:59.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\Menu.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\Menu.cs",
+              "ToolTip": "D:\\App_Nhom4\\App_Nhom4\\Menu.cs",
+              "RelativeToolTip": "App_Nhom4\\Menu.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:19:01.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Playfair.Designer.cs",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\Playfair.Designer.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\Playfair.Designer.cs",
+              "ToolTip": "D:\\App_Nhom4\\App_Nhom4\\Playfair.Designer.cs",
+              "RelativeToolTip": "App_Nhom4\\Playfair.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T14:10:49.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Playfair.cs [Design]",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\Playfair.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\Playfair.cs",
+              "ToolTip": "D:\\HOCTAP\\2024-2025\\HK2\\ATMMT\\DoAn\\App_Nhom4\\App_Nhom4\\Playfair.cs [Design]",
+              "RelativeToolTip": "..\\HOCTAP\\2024-2025\\HK2\\ATMMT\\DoAn\\App_Nhom4\\App_Nhom4\\Playfair.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T12:55:50.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\App_Nhom4\\App_Nhom4\\Program.cs",
+              "RelativeDocumentMoniker": "App_Nhom4\\Program.cs",
+              "ToolTip": "D:\\App_Nhom4\\App_Nhom4\\Program.cs",
+              "RelativeToolTip": "App_Nhom4\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:21:43.379Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

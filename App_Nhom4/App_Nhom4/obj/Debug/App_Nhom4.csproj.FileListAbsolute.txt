@@ -1,0 +1,12 @@
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\bin\Debug\App_Nhom4.exe.config
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\bin\Debug\App_Nhom4.exe
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\bin\Debug\App_Nhom4.pdb
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.csproj.AssemblyReference.cache
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.Properties.Resources.resources
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.csproj.GenerateResource.cache
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.csproj.CoreCompileInputs.cache
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.exe
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.pdb
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.Menu.resources
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.RSA.resources
+D:\HOCTAP\2024-2025\HK2\ATMMT\DoAn\App_Nhom4\App_Nhom4\obj\Debug\App_Nhom4.Playfair.resources
